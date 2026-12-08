@@ -94,6 +94,7 @@ Key Defense Federal Acquisition Regulation Supplement clauses that drive CMMC:
 
 - [NIST CUI SSP Template](https://csrc.nist.gov/files/pubs/sp/800/171/r2/upd1/final/docs/cui-ssp-template-final.docx) - Official NIST System Security Plan template for 800-171 (Word doc).
 - [Peak InfoSec Free Templates](https://peakinfosec.com/resources/nist-sp-800-171-and-cmmc-templates/) - Free SSP, POA&M, and policy templates for the DIB from a former DIBCAC assessor.
+- [CMMC Level 1 Crosswalk](https://maxplaybooks.gumroad.com/l/xtzzjr) - Free one-page crosswalk mapping the 15 FAR 52.204-21 requirements to CMMC Level 1 self-assessment and SPRS submission steps.
 - [CMMCAudit.org Templates](https://www.cmmcaudit.org/policy-templates-and-tools-for-cmmc-and-800-171/) - Curated list of free and paid policy template sources.
 - [NIST 800-171 Control Family Mapping](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final) - Appendix D maps 800-171 controls to 800-53 for organizations needing both.
 
